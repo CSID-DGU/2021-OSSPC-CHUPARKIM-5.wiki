@@ -1,7 +1,7 @@
 ## CHUPARKIM wiki 🧠
 
-[home](http://www.naver.com)
+[home](https://github.com/CSID-DGU/2021-OSSPC-CHUPARKIM-5/wiki)
 
-[dev rules](http://www.naver.com)
+[dev rule](https://github.com/CSID-DGU/2021-OSSPC-CHUPARKIM-5/wiki/dev-rules)
 
-[meeting]()
+[meeting log](https://github.com/CSID-DGU/2021-OSSPC-CHUPARKIM-5/wiki/meeting-log)
