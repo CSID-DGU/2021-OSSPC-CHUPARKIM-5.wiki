@@ -1,1 +1,0 @@
-CHUPARKIM wiki!
