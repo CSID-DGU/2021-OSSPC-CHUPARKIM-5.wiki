@@ -53,12 +53,16 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
         git remote add upstream [url]
         ```
 
+***
+
     main: 배포 가능한 상태만을 관리한다.
+
 
     develop:
     기능 개발을 위한 branch들을 병합하기 위해 사용한다.
 
     모든 기능이 추가되고 버그가 수정되어 배포가능한 안정적인 상태라면 develop branch를 main branch에 merge한다.
+
 
     feature:
     작업할 때에는 각자 새로운 branch에서 작업한다.
@@ -71,18 +75,28 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
 
     (Reference: [https://wonit.tistory.com/368](https://wonit.tistory.com/368), [https://www.kyungyeon.dev/posts/13](https://www.kyungyeon.dev/posts/13))
 
+
 - **code**
+
     변수명, 함수명은 자유롭게 정한다. 하지만 새롭게 선언한 경우 반드시 주석처리를 통해 해당 변수나 함수의 목적을 밝히도록 한다.
 
+
 - **issue**
+
     버그 발생, 기능 추가 등의 내용에 대해issue를 생성하여 의견을 주고받는다.
 
+
 - **merge**
+
     merge하기 위해서는 항상 pull request를 거친다.
     pull request가 있는 경우 해당 issue를 보고 반드시 피드백을 남긴다.
 
+
 - **meeting**
+
     회의는 매주 수요일과 일요일에 정기적으로 진행한다. 회의 시작 후 10분간은 현재 작업 상황에 대해 개략적으로 이야기하고 시작한다. 회의는 특별한 issue가 없어도 반드시 참석하는 것으로 하고, 회의 후에는 매번 스케줄을 re-mapping한다. 그리고 이를 반드시 구글 공유문서에 기록한다.
+
+
 
 ## 플로우차트 (대략적으로)
 
