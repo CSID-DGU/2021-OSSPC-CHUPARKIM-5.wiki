@@ -1,4 +1,7 @@
-* Welcome to CHUPARKIM's team project!
-# 협업방법
+## chuparkim wiki 🧠
 
-# 회의록
+[home](http://www.naver.com)
+
+[dev rules](http://www.naver.com)
+
+[meeting]
