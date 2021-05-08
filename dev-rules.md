@@ -23,6 +23,7 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
 ### github
 
 - **commit message**
+
     제목과 본문을 빈 행으로 구분
 
     제목을 50글자 내로 제한
@@ -38,12 +39,14 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
     (Reference: [https://blog.ull.im/engineering/2019/03/10/logs-on-git.html](https://blog.ull.im/engineering/2019/03/10/logs-on-git.html))
 
 - **branch**
-    메인 저장소: 오픈소스 프로젝트 github main repository (upstream)
 
-    내 저장소: github 각자 계정에 있는 repository (메인 저장소로부터 fork한 저장소, origin)
+    - 메인 저장소: 오픈소스 프로젝트 github main repository (upstream)
 
-    로컬 저장소: 각자 컴퓨터에 생성한 git repository file
-    작업 공간: 실제 소스코드가 있는 workspace
+    - 내 저장소: github 각자 계정에 있는 repository (메인 저장소로부터 fork한 저장소, origin)
+
+    - 로컬 저장소: 각자 컴퓨터에 생성한 git repository file
+
+    - 작업 공간: 실제 소스코드가 있는 workspace
 
     1) 메인 저장소를 내 저장소로 fork한다. 그러면 내 원격 저장소에 저장되어 작업할 수 있는 환경이 마련된다.
     2) 로컬 저장소에 clone한 후, origin과 upstream을 설정한다.
