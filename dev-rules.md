@@ -53,8 +53,6 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
         git remote add upstream [url]
         ```
 
-***
-
     main: 배포 가능한 상태만을 관리한다.
 
 
@@ -100,4 +98,4 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
 
 ## 플로우차트 (대략적으로)
 
-![%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A9%E1%86%A8%20%E1%84%8B%E1%85%A5%E1%86%B9%E1%84%8B%E1%85%B3%E1%86%B7%200d98ddf5018e4e418298d3e3dde0badf/Untitled.png](%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A9%E1%86%A8%20%E1%84%8B%E1%85%A5%E1%86%B9%E1%84%8B%E1%85%B3%E1%86%B7%200d98ddf5018e4e418298d3e3dde0badf/Untitled.png)
+![Flowchart(1)](https://user-images.githubusercontent.com/79244054/117550737-dfaca900-b07c-11eb-8bc6-2117e4444216.jpg)
