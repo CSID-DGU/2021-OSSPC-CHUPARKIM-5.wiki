@@ -48,24 +48,26 @@ base source: [PYTRIS](https://github.com/injekim/PYTRIS)
 
     - 작업 공간: 실제 소스코드가 있는 workspace
 
-    1) 메인 저장소를 내 저장소로 fork한다. 그러면 내 원격 저장소에 저장되어 작업할 수 있는 환경이 마련된다.
-    2) 로컬 저장소에 clone한 후, origin과 upstream을 설정한다.
+      1) 메인 저장소를 내 저장소로 fork한다. 그러면 내 원격 저장소에 저장되어 작업할 수 있는 환경이 마련된다.
+      2) 로컬 저장소에 clone한 후, origin과 upstream을 설정한다.
 
         ```kotlin
         git remote add origin [url]
         git remote add upstream [url]
         ```
 
-    main: 배포 가능한 상태만을 관리한다.
+    - main: 배포 가능한 상태만을 관리한다.
 
 
-    develop:
+    - develop:
+
     기능 개발을 위한 branch들을 병합하기 위해 사용한다.
 
     모든 기능이 추가되고 버그가 수정되어 배포가능한 안정적인 상태라면 develop branch를 main branch에 merge한다.
 
 
-    feature:
+    - feature:
+
     작업할 때에는 각자 새로운 branch에서 작업한다.
 
     개발이 완료되면 develop branch로 merge하여 팀원들과 공유한다.
