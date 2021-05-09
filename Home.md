@@ -1,3 +1,3 @@
 ## **CHUPARKIM WIKI**
-Welcome! Welcome! \n
+Welcome! Welcome!  
 CHUPARKIM wiki 🧠 
