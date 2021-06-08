@@ -107,9 +107,9 @@ Git Hub에 있는 wiki와 readme를 활용해서 정보를 채워 넣을 것.
 * 중간발표 역할분담, 발표순서 (1.정현, 2.상주, 3.예진)
 
 * 남은 구현목표
--1. _dualscreen 사이즈 조정수정 및, 배경처리, 스코어 계산방식 처리_
--2. _rotate 2회전, 3회전 화면 유격문제 & text_
--3. _메뉴, pause , info sizeable 조정, sound와 sound menu(on/off) 추가 gameover에서 스코어 sorting 되는 방식 수정하고 ranking board만들기
+    -1. _dualscreen 사이즈 조정수정 및, 배경처리, 스코어 계산방식 처리_
+    -2. _rotate 2회전, 3회전 화면 유격문제 & text_
+    -3. _메뉴, pause , info sizeable 조정, sound와 sound menu(on/off) 추가 gameover에서 스코어 sorting 되는 방식 수정하고 ranking board만들기
 
 ## 06/02(수) -회의
 * 간단하게 각자 진행상황 브리핑... 모드수정과 관련한 오류발생은 거의 해결되었음.... 
