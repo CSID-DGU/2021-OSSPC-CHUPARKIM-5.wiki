@@ -104,4 +104,10 @@ Git Hub에 있는 wiki와 readme를 활용해서 정보를 채워 넣을 것.
 
 * resize 구현에 관해 문답시간을 갖음. 
 
-* 중간발표 역할분담, 앞으로 개발필요 부분 정의(추후 업로드...git hub 충돌 관련해서도 upload, Issue 도 업로드 할것)
+* 중간발표 역할분담, 발표순서 (1.정현, 2.상주, 3.예진)
+
+*남은 구현목표 
+- dualscreen 사이즈 조정수정 및, 배경처리, 스코어 계산방식 처리
+- otate 2회전, 3회전 화면 유격문제 & text
+- 메뉴, pause , info sizeable 조정, sound와 sound menu(on/off) 추가 gameover에서 스코어 sorting 되는 방식 수정하고 ranking board만들기
+
